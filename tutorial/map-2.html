@@ -3,28 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <title>Step 2: selecting data from loaded dataset</title>
-    <script src="https://d3js.org/d3.v7.min.js"></script>
 </head>
 <body>
 
-<script>
-    const map = {};
+<script type="module">
+    import * as d3 from "https://cdn.jsdelivr.net/npm/d3@7/+esm";
 
     const shapeFile_geojson = '../data-geojson/world.geojson';
 
-    d3.json(shapeFile_geojson)
-      .then(function(data) {
-        map.features   = data.features;
-        draw();
-    });
+    const data = await d3.json(shapeFile_geojson);
 
-    function draw() {
-        const ol = d3.select("body").append("ol");
-        ol.selectAll("li.country")
-          .data(map.features)
-            .join("li").attr("class", "country")
-              .text(d => d.properties.name + " ("+ d.id + ")");
-    }
+    const ol = d3.select("body").append("ol");
+
+    ol.selectAll("li.country")
+        .data(data.features)
+        .join("li")
+        .attr("class", "country")
+        .text(d => `${d.properties.name} (${d.id})`);
 </script>
 
 </body>

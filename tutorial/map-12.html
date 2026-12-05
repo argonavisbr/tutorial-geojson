@@ -16,30 +16,29 @@
 <body>
 <svg height="500" width="960"></svg>
 
-<script>
-    const svg = d3.select("svg");
+<script type="module">
+    import * as d3  from "https://esm.sh/d3@7";
+    import * as prj from "https://esm.sh/d3-geo-projection@4";
 
     const shapeFile_geojson = '../data-geojson/world.geojson';
 
+    const svg = d3.select("svg");
+
     const geoPath = d3.geoPath();
-    const projection = d3.geoMollweide();
-                     //d3.geoOrthographic();
+    const projection = prj.geoMollweide(); // d3-geo-projection
     geoPath.projection(projection);
 
-    const map = {};
+    const data = await d3.json(shapeFile_geojson);
 
-    d3.json(shapeFile_geojson)
-            .then(function(data) {
-                map.features   = data.features;
-                draw();
-            });
+    svg.append("path")
+        .datum({type: "Sphere"})
+        .attr("d", geoPath)
+        .style("fill", "lightblue");
 
-    function draw() {
-        svg.selectAll("path.earth")
-           .data(map.features)
-              .join("path").attr("class", "earth")
-                .attr("d", geoPath);
-    }
+    svg.selectAll("path.earth")
+        .data(data.features)
+        .join("path").attr("class", "earth")
+        .attr("d", geoPath);
 </script>
 
 </body>

@@ -3,7 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <title>Step 8: Using D3 to generate an SVG path</title>
-    <script src="https://d3js.org/d3.v7.min.js"></script>
     <style>
         .poly {
             stroke: black;
@@ -15,7 +14,9 @@
 <body>
 <svg height="500" width="960"></svg>
 
-<script>
+<script type="module">
+    import * as d3 from "https://cdn.jsdelivr.net/npm/d3@7/+esm";
+
     const svg = d3.select("svg");
     const pathData = "M-10,0 L-3,10 L10,7 L10,-7 L-3,-10 Z";
 

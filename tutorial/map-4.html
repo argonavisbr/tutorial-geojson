@@ -3,7 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <title>Step 4: plotting the coordinates with characters</title>
-    <script src="https://d3js.org/d3.v7.min.js"></script>
     <style>
         .point {
             position: absolute;
@@ -12,7 +11,9 @@
 </head>
 <body>
 
-<script>
+<script type="module">
+    import * as d3 from "https://cdn.jsdelivr.net/npm/d3@7/+esm";
+
     const map = {};
 
     const shapeFile_geojson = '../data-geojson/world.geojson';

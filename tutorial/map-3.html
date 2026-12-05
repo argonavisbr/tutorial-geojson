@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <title>Step 3: selecting coordinates from loaded dataset</title>
-    <script src="https://d3js.org/d3.v7.min.js"></script>
 </head>
 <body>
 
-<script>
+<script type="module">
+    import * as d3 from "https://cdn.jsdelivr.net/npm/d3@7/+esm";
+
     const map = {};
 
     const shapeFile_geojson = '../data-geojson/world.geojson';

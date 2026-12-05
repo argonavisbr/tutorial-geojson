@@ -4,45 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c9fb30d3-e3dc-4559-a9d4-3c11ad43600a" name="Default" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+    <list default="true" id="c9fb30d3-e3dc-4559-a9d4-3c11ad43600a" name="Default" comment="Updated to D3 version 7">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/csv/API_SP.POP.TOTL_DS2_en_csv_v2_63973.csv" beforeDir="false" afterPath="$PROJECT_DIR$/data-csv/API_SP.POP.TOTL_DS2_en_csv_v2_63973.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/csv/cities15000.csv" beforeDir="false" afterPath="$PROJECT_DIR$/data-csv/cities15000.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/csv/mortes_acidentes_transito_2016.csv" beforeDir="false" afterPath="$PROJECT_DIR$/data-csv/mortes_acidentes_transito_2016.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/csv/mortes_acidentes_transito_2016_estados.csv" beforeDir="false" afterPath="$PROJECT_DIR$/data-csv/mortes_acidentes_transito_2016_estados.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/csv/municipios.csv" beforeDir="false" afterPath="$PROJECT_DIR$/data-csv/municipios.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/csv/populacao_2016_estados.csv" beforeDir="false" afterPath="$PROJECT_DIR$/data-csv/populacao_2016_estados.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/csv/populacao_2016_municipios.csv" beforeDir="false" afterPath="$PROJECT_DIR$/data-csv/populacao_2016_municipios.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/geo/estados_br.geojson" beforeDir="false" afterPath="$PROJECT_DIR$/data-geojson/estados_br.geojson" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/geo/example.geojson" beforeDir="false" afterPath="$PROJECT_DIR$/data-geojson/example.geojson" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/geo/municipios_br.geojson" beforeDir="false" afterPath="$PROJECT_DIR$/data-geojson/municipios_br.geojson" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/geo/ne_110m_admin_0_countries.json" beforeDir="false" afterPath="$PROJECT_DIR$/data-geojson/ne_110m_admin_0_countries.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/geo/world.geojson" beforeDir="false" afterPath="$PROJECT_DIR$/data-geojson/world.geojson" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/populacao/populacao_brasil_choropleth.html" beforeDir="false" afterPath="$PROJECT_DIR$/example-population/populacao_brasil_choropleth.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/populacao/populacao_cities_dot_dist.html" beforeDir="false" afterPath="$PROJECT_DIR$/example-population/populacao_cities_dot_dist.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/transito/choropleth-1.html" beforeDir="false" afterPath="$PROJECT_DIR$/example-accidents/choropleth-1.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/transito/choropleth-2.html" beforeDir="false" afterPath="$PROJECT_DIR$/example-accidents/choropleth-2.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/transito/graduated-dots.html" beforeDir="false" afterPath="$PROJECT_DIR$/example-accidents/graduated-dots.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/tutorial/map-1.html" beforeDir="false" afterPath="$PROJECT_DIR$/tutorial/map-1.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/tutorial/map-10.html" beforeDir="false" afterPath="$PROJECT_DIR$/tutorial/map-10.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/tutorial/map-11.html" beforeDir="false" afterPath="$PROJECT_DIR$/tutorial/map-11.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/tutorial/map-12.html" beforeDir="false" afterPath="$PROJECT_DIR$/tutorial/map-12.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tutorial/map-13.html" beforeDir="false" afterPath="$PROJECT_DIR$/tutorial/map-13.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tutorial/map-14.html" beforeDir="false" afterPath="$PROJECT_DIR$/tutorial/map-14.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tutorial/map-15.html" beforeDir="false" afterPath="$PROJECT_DIR$/tutorial/map-15.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tutorial/map-16.html" beforeDir="false" afterPath="$PROJECT_DIR$/tutorial/map-16.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tutorial/map-17.html" beforeDir="false" afterPath="$PROJECT_DIR$/tutorial/map-17.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tutorial/map-18.html" beforeDir="false" afterPath="$PROJECT_DIR$/tutorial/map-18.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tutorial/map-19.html" beforeDir="false" afterPath="$PROJECT_DIR$/tutorial/map-19.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/tutorial/map-2.html" beforeDir="false" afterPath="$PROJECT_DIR$/tutorial/map-2.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/tutorial/map-3.html" beforeDir="false" afterPath="$PROJECT_DIR$/tutorial/map-3.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/tutorial/map-4.html" beforeDir="false" afterPath="$PROJECT_DIR$/tutorial/map-4.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/tutorial/map-5.html" beforeDir="false" afterPath="$PROJECT_DIR$/tutorial/map-5.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tutorial/map-6.html" beforeDir="false" afterPath="$PROJECT_DIR$/tutorial/map-6.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tutorial/map-6a.html" beforeDir="false" afterPath="$PROJECT_DIR$/tutorial/map-6a.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/tutorial/map-7.html" beforeDir="false" afterPath="$PROJECT_DIR$/tutorial/map-7.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/tutorial/map-8.html" beforeDir="false" afterPath="$PROJECT_DIR$/tutorial/map-8.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/tutorial/map-9.html" beforeDir="false" afterPath="$PROJECT_DIR$/tutorial/map-9.html" afterDir="false" />
@@ -52,12 +23,31 @@
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="ComposerSettings">
+    <execution>
+      <execution>
+        <execution />
+      </execution>
+    </execution>
+  </component>
   <component name="CreatePatchCommitExecutor">
     <option name="PATCH_PATH" value="" />
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;helderdarocha&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/argonavisbr/tutorial-geojson&quot;,
+    &quot;accountId&quot;: &quot;ca4d8ae2-4f40-4bdf-b32e-86183ab79c10&quot;
+  }
+}</component>
   <component name="IdeDocumentHistory">
     <option name="CHANGED_PATHS">
       <list>
@@ -103,11 +93,73 @@
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
-  <component name="PhpWorkspaceProjectConfiguration" backward_compatibility_performed="true" />
-  <component name="ProjectColorInfo"><![CDATA[{
-  "customColor": "",
-  "associatedIndex": 8
-}]]></component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000137519907015" />
+      <entry key="MS500" value="1.1066731489495794" />
+      <entry key="S2" value="1.7431730448818226" />
+      <entry key="S5" value="2.727539442558478" />
+      <entry key="S10" value="3.554720691016695" />
+      <entry key="S30" value="4.424001736643078" />
+      <entry key="S60" value="4.698122971239844" />
+      <entry key="M2" value="4.845410951732253" />
+      <entry key="M5" value="4.937263956289296" />
+      <entry key="M10" value="4.968479834094042" />
+      <entry key="M15" value="4.9789525909252585" />
+      <entry key="M30" value="4.989459273884956" />
+      <entry key="H1" value="4.994725374217705" />
+      <entry key="H2" value="4.997361620509947" />
+      <entry key="H4" value="4.998680543490446" />
+      <entry key="D1" value="4.999780053521363" />
+      <entry key="W1" value="4.999968578166753" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.0049787622136575355" />
+      <entry key="MS500" value="0.3712831108727316" />
+      <entry key="S2" value="1.2760410884818234" />
+      <entry key="S5" value="2.3900578445157263" />
+      <entry key="S10" value="3.326945300025753" />
+      <entry key="S30" value="4.3280975686531615" />
+      <entry key="S60" value="4.6470739837344786" />
+      <entry key="M2" value="4.819058876059229" />
+      <entry key="M5" value="4.926517272576149" />
+      <entry key="M10" value="4.963071562865606" />
+      <entry key="M15" value="4.975339268085826" />
+      <entry key="M30" value="4.987648696407883" />
+      <entry key="H1" value="4.9938191042625935" />
+      <entry key="H2" value="4.99690823995245" />
+      <entry key="H4" value="4.998453791782205" />
+      <entry key="D1" value="4.999742253035185" />
+      <entry key="W1" value="4.999963177888245" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 8
+}</component>
   <component name="ProjectFrameBounds">
     <option name="x" value="218" />
     <option name="y" value="25" />
@@ -242,21 +294,33 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "WebServerToolWindowFactoryState": "false",
-    "git-widget-placeholder": "master",
-    "last_opened_file_path": "/Users/helderdarocha/IdeaProjects/tutorial-geojson",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "settings.editor.selected.configurable": "Errors",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;CidrDebugProfileConversion&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/helderdarocha/IdeaProjects/tutorial-geojson&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;org.rust.cargo.project.model.impl.CargoExternalSystemProjectAware.subscribe.first.balloon&quot;: &quot;&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;Errors&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/tutorial" />
@@ -269,15 +333,8 @@
     </key>
   </component>
   <component name="RunManager">
-    <configuration default="true" type="PHPUnitRunConfigurationType" factoryName="PHPUnit">
-      <TestRunner />
-      <method />
-    </configuration>
     <configuration default="true" type="PhpBehatConfigurationType" factoryName="Behat">
       <BehatRunner />
-      <method />
-    </configuration>
-    <configuration default="true" type="PhpLocalRunConfigurationType" factoryName="PHP Console">
       <method />
     </configuration>
     <configuration default="true" type="js.build_tools.gulp">
@@ -302,6 +359,13 @@
       <method v="2" />
     </configuration>
   </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -316,8 +380,21 @@
       <workItem from="1675450678607" duration="434000" />
       <workItem from="1675950326815" duration="355000" />
       <workItem from="1696981530997" duration="653000" />
-      <workItem from="1726166408123" duration="7464000" />
+      <workItem from="1726166408123" duration="10402000" />
+      <workItem from="1726228601653" duration="1932000" />
+      <workItem from="1775076648769" duration="420000" />
+      <workItem from="1775088293951" duration="595000" />
+      <workItem from="1775180350076" duration="1408000" />
     </task>
+    <task id="LOCAL-00001" summary="Updated to D3 version 7">
+      <option name="closed" value="true" />
+      <created>1726181896939</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1726181896939</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TimeTrackingManager">
@@ -359,6 +436,10 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Updated to D3 version 7" />
+    <option name="LAST_COMMIT_MESSAGE" value="Updated to D3 version 7" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
