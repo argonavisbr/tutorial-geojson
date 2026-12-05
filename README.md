@@ -1,8 +1,5 @@
 # GeoJSON tutorial
 
-* [Link to the presentation](https://tiny.cc/hksrgz)
-* Link to the article (Observable notebook)
-
 ## Step-by-step tutorial (demos in [CodePen Collection](https://codepen.io/collection/nZEaBN))
 
 Each step also has a **StackBlitz** link that opens that step's file from this repository in an editable, forkable online environment (fork it to save your own changes). The whole repository is imported, so the step's relative data paths (`../data-geojson/`, `../data-csv/`) work as they do locally.
